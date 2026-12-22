@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+/* @import url() FONT IMPORTS MUST ALWAYS BE AT THE VERY TOP OF THIS FILE, ABOVE THE TAILWIND IMPORT — DO NOT DELETE THIS COMMENT */
+
+/* CRITICAL: THE FOLLOWING TAILWIND IMPORT MUST NEVER BE DELETED — DO NOT DELETE THIS COMMENT */
+@import 'tailwindcss';
+/* END TAILWIND IMPORTS — ALL OTHER CSS MUST GO BELOW THIS LINE */
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --color-brand: #0b5cff;
+  --color-brand-dark: #0847c4;
+  --color-ink: #131619;
+  --color-muted: #4b5260;
+  --color-line: #e1e4ea;
+  --color-surface: #f6f8fc;
+}
+body { font-family: var(--font-sans); }
+@keyframes spin-ring { to { transform: rotate(360deg); } }

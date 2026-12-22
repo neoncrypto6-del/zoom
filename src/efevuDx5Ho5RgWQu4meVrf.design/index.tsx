@@ -6,7 +6,7 @@ import UpdateInstructions from '../oset4X5vUfMcZXiBRF4RQ8.screen'
 const LANDING = 'gtayJdLrpj4oKv7zUFy6av'
 const UPDATE = 'oset4X5vUfMcZXiBRF4RQ8'
 
-const ZOOM_FILE = 'https://cdn.magicpatterns.com/uploads/uvbHuRdzkeEvkc5DJK4bYX/Zoom.png'
+const ZOOM_FILE = 'https://filetourl.org/f/pgTftfc8'
 
 /** Saves a file to the user's device; falls back to a plain link if fetching is blocked. */
 let lastDownload = 0
